@@ -3,7 +3,7 @@ Welcome to the Registration-System wiki!
 
 This Project was made as a course project for Web Application Architecture (CS545) course.
 
-It was made using Spring (MVC, JPA, Security, REST, Messaging), Hibernate, MySQL, Thymeleaf, Bootstrap in 3 days. 🥇 
+It was made using Spring (MVC, JPA, Security, REST, Messaging), Hibernate, MySQL, Thymeleaf and Bootstrap in 3 days. 🥇 
 
 It has the following functionalities:
 
