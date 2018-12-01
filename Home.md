@@ -13,3 +13,5 @@ It has the following functionalities:
 * Mail Service to send email to created student accounts and authenticate based on that.
 * Course preference selection.
 * Create professors and assign to students.
+* Searching and enrolling courses.
+...
